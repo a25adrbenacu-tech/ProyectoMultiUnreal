@@ -1,0 +1,24 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/UI/Login.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/Maps/Login.umap",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/GameModes/LobbyGameMode.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/GameModes/LoginGameMode.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/Huds/LoginHUD.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/Maps/Lobby.umap",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/GameInstances/PepesGameInstance.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/MapActors/SlidingDoor.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/MapActors/DoorMaterial.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/Characters/Mannequins/Materials/M_Mannequin.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/ThirdPerson/Blueprints/BP_ThirdPersonPlayerController.uasset",
+				"E:/InsP-DV2N/PSP+SGE/Unreal/PepesRevenge/Content/Huds/CountdownHUD.uasset"
+			]
+		}
+	]
+}
